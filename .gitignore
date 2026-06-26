@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build outputs and archives
+dist/
+build/
+.next/
+.turbo/
+.cache/
+coverage/
+*.zip
+
+# Local runtime data and secrets
+backend/db/
+.env
+.env.*
+*.local
+
+# Tool and OS state
+.claude/
+.yarn/
+__pycache__/
+*.py[cod]
+.DS_Store
